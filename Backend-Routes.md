@@ -3,6 +3,6 @@
 creates a deck or pulls info for a deck and all associated cards
 
 
-POST /api/card
-PUT, DELETE /api/card/:id
+## POST /api/card
+## PUT, DELETE /api/card/:id
 create or modify a card
