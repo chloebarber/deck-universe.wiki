@@ -1,1 +1,1 @@
-Welcome to the deck-universe wiki!
+Deck Universe is a way for card game fans to discover and share open-source cardgames, with simple and powerful utilities for creating your own card game!
